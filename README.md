@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi, I'm Paridhi Laxkar 👋
 
-<!--
-**paridhi-laxkar/paridhi-laxkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **B.Tech Computer Science & Engineering** student at **Amity University Lucknow**, focused on **Artificial Intelligence, Machine Learning, and Intelligent Systems Research**.
 
-Here are some ideas to get you started:
+I currently serve as the **Chair of the Amity University Lucknow ACM Student Chapter**, where I lead technical initiatives, student outreach, and chapter operations, and I am an active **IEEE Student Member** (WIE & SIGHT).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔬 Research & Technical Interests
+- Machine Learning: Theory & Applications
+- Artificial Intelligence & Intelligent Systems
+- Communication Systems & Applied Computing
+
+---
+
+### 🏛️ Leadership & Involvement
+- **Chair** — ACM Student Chapter, Amity University Lucknow
+- **Student Member** — IEEE (Women in Engineering & SIGHT)
+- **Technical Coordinator & Session Anchor** — ICCCIS 2026
+
+---
+
+### 📫 Connect with Me
+- **Email:** [laxkarparidhi@gmail.com](mailto:laxkarparidhi@gmail.com)
